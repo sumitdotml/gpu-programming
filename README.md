@@ -4,7 +4,8 @@ Learning GPU programming and CUDA by writing kernels & pretending I know what I'
 
 ## Contents
 
-- `kernels/` — CUDA kernels (primary learning material)
+- `pmpp/` — vector add, matrix-vector and matmul kernels from my PMPP book exercises, with notes for chapter 4
+- `kernels/` — vector add in C, C++ and CUDA (the C++ and CUDA files are taken from the NVIDIA blog post linked below)
 - `notes.md` — personal notes on C++/CUDA concepts
 - `running_cuda_in_kaggle_or_colab.ipynb` — poor man's way to runing CUDA in either Google Colab or Kaggle
 
